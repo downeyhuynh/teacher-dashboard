@@ -69,7 +69,7 @@ const COPY = {
     howCalculated: 'How is this mark calculated?',
     howCalculatedIntro: 'Progress report marks are calculated by academic category.',
     howCalculatedCombine:
-      'All quiz and test points within a category are combined. A blank quiz or test counts as excused, and an excused quiz or test counts as completed and receives full points.',
+      'All graded quiz and test points within a category are combined. Quizzes or tests that have not been taken yet are left out of the total, and a recorded 0 is also left out until it is a real graded score.',
     howCalculatedExample:
       'For example, if a student earns 77 total points out of 90 possible points in Ratios and Proportional Relationships:',
     howCalculatedResult: 'An 85.6% corresponds to a Progress Report Mark of 3.',
@@ -142,7 +142,7 @@ const COPY = {
     howCalculated: '¿Cómo se calcula esta calificación?',
     howCalculatedIntro: 'Las calificaciones del informe de progreso se calculan por categoría académica.',
     howCalculatedCombine:
-      'Se combinan todos los puntos de pruebas y exámenes dentro de una categoría. Una prueba o examen en blanco cuenta como justificado, y uno justificado cuenta como completado y recibe todos los puntos.',
+      'Se combinan todos los puntos calificados de pruebas y exámenes dentro de una categoría. Las pruebas o exámenes que aún no se han tomado no cuentan en el total, y un 0 registrado también se deja fuera hasta que haya una calificación real.',
     howCalculatedExample:
       'Por ejemplo, si un estudiante obtiene 77 puntos de 90 posibles en Ratios and Proportional Relationships:',
     howCalculatedResult: 'Un 85.6% corresponde a una calificación del informe de progreso de 3.',

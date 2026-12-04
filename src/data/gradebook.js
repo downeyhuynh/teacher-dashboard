@@ -7,7 +7,8 @@
  * Families see this file after the site is published. Nothing typed into the browser is saved here.
  *
  * Score shape: { points, missing, excused }
- * A blank cell is excused. An excused assignment counts as completed and earns full points.
+ * A blank cell is stored as excused. For homework, excused counts as completed full points.
+ * For quizzes and tests, a blank / not-yet-taken score is left out of Marks (not 100%).
  * Only an entered 0 is missing work. missing: true counts as 0.
  * Quizzes and tests may set academicCategory. The Marks tab combines every
  * graded quiz and test in that category into one 1–4 mark. Homework is not included.
