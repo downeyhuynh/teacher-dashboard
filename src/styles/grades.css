@@ -241,6 +241,13 @@
   color: var(--color-accent);
 }
 
+.grade-report__note {
+  margin: 0 0 4px;
+  color: var(--color-text-muted, #5a6575);
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
 .grade-report__block {
   margin-top: 12px;
 }
