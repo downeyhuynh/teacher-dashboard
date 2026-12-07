@@ -108,8 +108,8 @@ function HowCalculated({ lang }) {
         <ul>
           <li>4 = 90–100%</li>
           <li>3 = 80–89%</li>
-          <li>2 = 60–79%</li>
-          <li>1 = {t(lang, 'below60')}</li>
+          <li>2 = 50–79%</li>
+          <li>1 = {t(lang, 'below50')}</li>
         </ul>
         <p>{t(lang, 'howCalculatedHomework')}</p>
       </div>

@@ -59,7 +59,7 @@ export function markFromPercent(percent) {
   const shown = Math.round(percent * 10) / 10
   if (shown >= 90) return 4
   if (shown >= 80) return 3
-  if (shown >= 60) return 2
+  if (shown >= 50) return 2
   return 1
 }
 

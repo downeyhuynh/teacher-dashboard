@@ -74,7 +74,7 @@ const COPY = {
       'For example, if a student earns 77 total points out of 90 possible points in Ratios and Proportional Relationships:',
     howCalculatedResult: 'An 85.6% corresponds to a Progress Report Mark of 3.',
     howCalculatedScaleLabel: 'The scale is:',
-    below60: 'Below 60%',
+    below50: 'Below 50%',
     howCalculatedHomework: 'Homework is tracked separately and does not affect these academic marks.',
   },
   es: {
@@ -147,7 +147,7 @@ const COPY = {
       'Por ejemplo, si un estudiante obtiene 77 puntos de 90 posibles en Ratios and Proportional Relationships:',
     howCalculatedResult: 'Un 85.6% corresponde a una calificación del informe de progreso de 3.',
     howCalculatedScaleLabel: 'La escala es:',
-    below60: 'Menos de 60%',
+    below50: 'Menos de 50%',
     howCalculatedHomework: 'La tarea se registra por separado y no afecta estas calificaciones académicas.',
   },
 }
