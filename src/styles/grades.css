@@ -549,6 +549,15 @@
   margin-bottom: 8px;
 }
 
+.marks-overview__subtitle {
+  margin: 4px 0 0;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-subtle);
+}
+
 .marks-overview__grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
@@ -565,6 +574,15 @@
 
 .marks-category-card {
   padding: 12px 14px;
+}
+
+.marks-category-card--overall {
+  border-color: rgba(13, 122, 111, 0.35);
+  background: linear-gradient(160deg, #ffffff 0%, rgba(13, 122, 111, 0.06) 100%);
+}
+
+.marks-category-card--overall .marks-category-card__mark {
+  font-size: 2.15rem;
 }
 
 .marks-category-card h4 {

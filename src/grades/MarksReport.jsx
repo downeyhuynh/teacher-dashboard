@@ -126,6 +126,9 @@ export function MarksReport({ student, data }) {
   )
   const entry = report.subjects.find((item) => item.subject === subject) || null
   const categories = (entry?.categories || []).filter((category) => !category.unassigned)
+  const overall = entry?.overall || null
+  const subjectName = subjectHeading(lang, subject)
+  const overallLabel = t(lang, 'overallSubjectMark').replace('{subject}', subjectName)
 
   return (
     <div className="marks-report">
@@ -144,23 +147,42 @@ export function MarksReport({ student, data }) {
         ))}
       </div>
       <h3 className="marks-section-title">{t(lang, 'progressReportMarks')}</h3>
-      {categories.length ? (
+      {categories.length || overall?.mark != null ? (
         <>
           <div className="marks-overview">
-            <div className="marks-overview__grid">
-              {categories.map((category) => (
-                <article key={category.name} className="marks-category-card">
-                  <h4>{category.name}</h4>
-                  <p className="marks-category-card__percent">
-                    {category.mark == null ? t(lang, 'noGrade') : formatCategoryPercent(category.percent)}
-                  </p>
-                  <p className="marks-category-card__mark">
-                    <span>{t(lang, 'markLabel')}</span>
-                    {category.mark ?? '—'}
-                  </p>
-                </article>
-              ))}
-            </div>
+            <article className="marks-category-card marks-category-card--overall">
+              <h4>{overallLabel}</h4>
+              <p className="marks-category-card__percent">
+                {overall?.mark == null
+                  ? t(lang, 'noGrade')
+                  : `${formatPointValue(overall.earned)}/${formatPointValue(overall.possible)} · ${formatCategoryPercent(overall.percent)}`}
+              </p>
+              <p className="marks-category-card__mark">
+                <span>{t(lang, 'overallMark')}</span>
+                {overall?.mark ?? '—'}
+              </p>
+            </article>
+            {categories.length ? (
+              <>
+                <h4 className="marks-overview__subtitle">{t(lang, 'categoryMarks')}</h4>
+                <div className="marks-overview__grid">
+                  {categories.map((category) => (
+                    <article key={category.name} className="marks-category-card">
+                      <h4>{category.name}</h4>
+                      <p className="marks-category-card__percent">
+                        {category.mark == null
+                          ? t(lang, 'noGrade')
+                          : formatCategoryPercent(category.percent)}
+                      </p>
+                      <p className="marks-category-card__mark">
+                        <span>{t(lang, 'markLabel')}</span>
+                        {category.mark ?? '—'}
+                      </p>
+                    </article>
+                  ))}
+                </div>
+              </>
+            ) : null}
           </div>
           {categories.map((category) => (
             <CategoryDetail key={category.name} lang={lang} category={category} />

@@ -162,7 +162,19 @@ export function buildStudentMarks(student, data) {
         if (name) named.push(entry)
         else unassigned.push(entry)
       }
-      return { subject, categories: [...named, ...unassigned] }
+      // Overall subject mark: all graded quiz/test points across categories.
+      const overallAssessments = named.flatMap((category) => category.assessments)
+      const overall = summarizeCategory(overallAssessments)
+      return {
+        subject,
+        categories: [...named, ...unassigned],
+        overall: {
+          earned: overall.earned,
+          possible: overall.possible,
+          percent: overall.percent,
+          mark: overall.mark,
+        },
+      }
     })
 
   return { subjects }
