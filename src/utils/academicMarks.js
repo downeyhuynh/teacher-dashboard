@@ -35,8 +35,8 @@ export function resolveAcademicCategory(assignment, subject) {
 /**
  * Every quiz and test stays on the list.
  * A blank / not-yet-taken quiz or test is left out of the category total (not counted as 100%).
- * A recorded 0 is shown as 0 and left out of the category total until it is a real graded score.
- * Missing work is also left out of the category total.
+ * A recorded 0 is included. N/A (excused) work is left out.
+ * Missing work with no recorded points is also left out of the category total.
  */
 export function readGradedScore(score, maxPoints) {
   const max = Number(maxPoints)
@@ -53,13 +53,16 @@ export function readGradedScore(score, maxPoints) {
   return { status: 'graded', graded: true, excused: false, points, maxPoints: safeMax }
 }
 
-/** Mark follows the percentage parents see, rounded to one decimal. */
+/**
+ * Type 1 achievement scale, on the percentage rounded to two decimals.
+ * 4: 87.50–100, 3: 75.00–87.49, 2: 62.50–74.99, 1: 0–62.49.
+ */
 export function markFromPercent(percent) {
   if (percent == null || !Number.isFinite(percent)) return null
-  const shown = Math.round(percent * 10) / 10
-  if (shown >= 90) return 4
-  if (shown >= 80) return 3
-  if (shown >= 50) return 2
+  const shown = Math.round(percent * 100) / 100
+  if (shown >= 87.5) return 4
+  if (shown >= 75) return 3
+  if (shown >= 62.5) return 2
   return 1
 }
 

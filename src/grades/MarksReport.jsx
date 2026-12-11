@@ -106,10 +106,10 @@ function HowCalculated({ lang }) {
         <p>{t(lang, 'howCalculatedResult')}</p>
         <p>{t(lang, 'howCalculatedScaleLabel')}</p>
         <ul>
-          <li>4 = 90–100%</li>
-          <li>3 = 80–89%</li>
-          <li>2 = 50–79%</li>
-          <li>1 = {t(lang, 'below50')}</li>
+          <li>4 = 87.50–100%</li>
+          <li>3 = 75.00–87.49%</li>
+          <li>2 = 62.50–74.99%</li>
+          <li>1 = 0–62.49%</li>
         </ul>
         <p>{t(lang, 'howCalculatedHomework')}</p>
       </div>

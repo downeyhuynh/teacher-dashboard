@@ -72,12 +72,11 @@ const COPY = {
     howCalculated: 'How is this mark calculated?',
     howCalculatedIntro: 'Progress report marks are calculated by academic category.',
     howCalculatedCombine:
-      'All graded quiz and test points within a category are combined. Quizzes or tests that have not been taken yet are left out of the total, and a recorded 0 is also left out until it is a real graded score.',
+      'All graded quiz and test points within a category are combined, including a score of 0. Assignments marked N/A are left out of the total.',
     howCalculatedExample:
       'For example, if a student earns 77 total points out of 90 possible points in Ratios and Proportional Relationships:',
     howCalculatedResult: 'An 85.6% corresponds to a Progress Report Mark of 3.',
     howCalculatedScaleLabel: 'The scale is:',
-    below50: 'Below 50%',
     howCalculatedHomework: 'Homework is tracked separately and does not affect these academic marks.',
   },
   es: {
@@ -148,12 +147,11 @@ const COPY = {
     howCalculated: '¿Cómo se calcula esta calificación?',
     howCalculatedIntro: 'Las calificaciones del informe de progreso se calculan por categoría académica.',
     howCalculatedCombine:
-      'Se combinan todos los puntos calificados de pruebas y exámenes dentro de una categoría. Las pruebas o exámenes que aún no se han tomado no cuentan en el total, y un 0 registrado también se deja fuera hasta que haya una calificación real.',
+      'Se combinan todos los puntos calificados de pruebas y exámenes dentro de una categoría, incluido un 0. Las evaluaciones marcadas N/A no cuentan en el total.',
     howCalculatedExample:
       'Por ejemplo, si un estudiante obtiene 77 puntos de 90 posibles en Ratios and Proportional Relationships:',
     howCalculatedResult: 'Un 85.6% corresponde a una calificación del informe de progreso de 3.',
     howCalculatedScaleLabel: 'La escala es:',
-    below50: 'Menos de 50%',
     howCalculatedHomework: 'La tarea se registra por separado y no afecta estas calificaciones académicas.',
   },
 }
